@@ -100,6 +100,15 @@ Passionné par le développement web et l’architecture cloud-native, je recher
   <img src="https://streak-stats.demolab.com/?user=JEMAA-Youssef&theme=tokyonight&hide_border=true"/>
 </p>
 
+## 🐍 Contributions
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JEMAA-Youssef/JEMAA-Youssef/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JEMAA-Youssef/JEMAA-Youssef/output/github-snake.svg" />
+    <img alt="Snake animation des contributions GitHub" src="https://raw.githubusercontent.com/JEMAA-Youssef/JEMAA-Youssef/output/github-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## 🌍 Langues
